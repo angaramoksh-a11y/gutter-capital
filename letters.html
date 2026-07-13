@@ -1,0 +1,412 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Letters, Writing &amp; Conversations — Gutter Capital</title>
+<meta name="description" content="Everything Gutter Capital has published — quarterly letters to our partners, essays on affordability, housing and AI, and conversations with the founders building companies of consequence. Reverse-chronological, 2021–2026.">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTMiIGZpbGw9IiMxMTExMTAiLz48dGV4dCB4PSIzMiIgeT0iNDYiIGZvbnQtZmFtaWx5PSJHZW9yZ2lhLFRpbWVzIE5ldyBSb21hbixzZXJpZiIgZm9udC1zaXplPSI0NCIgZm9udC13ZWlnaHQ9IjYwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2Y0ZjFlYSI+RzwvdGV4dD48L3N2Zz4=">
+<script>
+/* pre-paint: QA flag only — html.anim is added in the tail, inside rAF */
+(function(){
+  try{
+    var q = new URLSearchParams(location.search);
+    if(q.get('static')==='1'){ document.documentElement.classList.add('static'); }
+    var sh = parseInt(q.get('shift')||'0',10);
+    if(sh>0){
+      var st = document.createElement('style');
+      st.textContent = 'body{transform:translateY(-'+sh+'px)} .nav,.sb-badge,.ribbon{position:absolute!important}';
+      document.head.appendChild(st);
+    }
+  }catch(e){}
+})();
+</script>
+<style>
+/* ===== page-only components (Letters archive) — kept in-page so the shared
+   site.css stays pristine while sibling builds run concurrently ===== */
+.arch-head{display:grid;grid-template-columns:1fr auto;gap:clamp(30px,6vw,90px);align-items:center}
+.arch-head .lead{max-width:50ch;color:var(--muted);font-size:var(--h6);margin-top:26px;line-height:1.6}
+.arch-head h1{max-width:16ch;margin-top:22px}
+.arch-head .count{
+  margin-top:34px;display:inline-flex;align-items:center;gap:14px;
+  font-family:var(--sans);font-size:var(--eyebrow);letter-spacing:.3em;text-transform:uppercase;color:var(--muted);
+}
+.arch-head .count::before{content:"";width:34px;height:1px;background:var(--accent)}
+.arch-art{flex:0 0 auto;display:flex;align-items:center;justify-content:center}
+.arch-art svg{width:clamp(150px,17vw,240px);height:auto;overflow:visible}
+
+.archive{padding-top:0}
+.yr-group{
+  display:grid;grid-template-columns:130px 1fr;gap:clamp(22px,5vw,72px);
+  border-top:1px solid var(--faint);padding-top:30px;margin-top:12px;
+}
+.yr-group .yr{
+  font-family:var(--serif);font-weight:340;font-size:var(--h2);line-height:1;color:var(--muted);
+  position:sticky;top:104px;align-self:start;font-variant-numeric:tabular-nums;
+}
+.rows{display:flex;flex-direction:column}
+.entry{
+  display:grid;grid-template-columns:118px minmax(0,1fr) auto;gap:clamp(16px,3.2vw,44px);
+  align-items:baseline;padding:28px 0;border-bottom:1px solid var(--faint);
+  text-decoration:none;color:var(--ink);
+  transition:background .3s ease,padding-left .35s ease;
+}
+.entry:hover,.entry:focus-visible{background:var(--paper-2);padding-left:14px}
+.entry .e-date{
+  font-size:var(--small);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);
+  font-variant-numeric:tabular-nums;white-space:nowrap;line-height:1.5;
+}
+.entry .e-body{min-width:0}
+.entry .e-title{
+  font-family:var(--serif);font-weight:340;font-size:var(--h3);line-height:1.28;color:var(--ink);
+  transition:color .3s ease;
+}
+.entry:hover .e-title,.entry:focus-visible .e-title{color:var(--ink)}
+.entry .e-meta{margin-top:9px;font-size:var(--small);letter-spacing:.06em;color:var(--muted)}
+.entry .e-meta .who{color:var(--ink);opacity:.72}
+.entry .e-right{display:flex;align-items:center;gap:18px;white-space:nowrap;justify-self:end}
+.entry .e-tag{
+  font-family:var(--sans);font-size:var(--eyebrow);font-weight:400;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);
+}
+.entry .e-go{
+  font-family:var(--sans);font-size:1rem;color:var(--muted);
+  transform:translate(-4px,2px);transition:transform .3s ease,color .3s ease;
+}
+.entry:hover .e-go,.entry:focus-visible .e-go{transform:translate(2px,-2px);color:var(--ink)}
+
+@media(max-width:900px){
+  .arch-head{grid-template-columns:1fr;gap:8px}
+  .arch-art{order:-1;justify-content:flex-start}
+  .arch-art svg{width:clamp(120px,30vw,180px)}
+  .yr-group{grid-template-columns:1fr;gap:0}
+  .yr-group .yr{position:static;font-size:var(--h3);margin-bottom:6px}
+  .entry{grid-template-columns:1fr;gap:6px;padding:24px 0;align-items:start}
+  .entry:hover,.entry:focus-visible{padding-left:8px}
+  .entry .e-date{order:-1}
+  .entry .e-right{justify-self:start;margin-top:10px;gap:14px}
+  .entry .e-go{transform:none}
+  .entry:hover .e-go,.entry:focus-visible .e-go{transform:translateX(3px)}
+}
+</style>
+</head>
+<body>
+
+<!-- hand-drawn wobble filter for every doodle -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <filter id="rough" x="-8%" y="-8%" width="116%" height="116%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.013 0.021" numOctaves="2" seed="11" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="4.5"/>
+    </filter>
+    <!-- pen-tremble variants — the .doodle CSS boils through these so every line keeps lightly scratching -->
+    <filter id="rough2" x="-8%" y="-8%" width="116%" height="116%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.0135 0.0205" numOctaves="2" seed="3" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="4.9"/>
+    </filter>
+    <filter id="rough3" x="-8%" y="-8%" width="116%" height="116%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.0125 0.0215" numOctaves="2" seed="24" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="4.2"/>
+    </filter>
+    <filter id="rough4" x="-8%" y="-8%" width="116%" height="116%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.013 0.021" numOctaves="2" seed="8" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="4.7"/>
+    </filter>
+  </defs>
+</svg>
+
+<div class="sb-badge">Storyboard</div>
+<div class="ribbon">#52 Gutter Capital &middot; Letters &middot; Ref &mdash; Robin Capital</div>
+
+<header class="nav">
+  <a class="wordmark" href="index.html" aria-label="Gutter Capital — home"><span class="cap">G</span><span class="sc">UTTER</span><svg class="wm-line" viewBox="0 0 200 10" aria-hidden="true" focusable="false"><path pathLength="1" d="M4,6.4 C36,3.2 78,7.6 118,5 C148,3.2 176,6 196,4.4"/></svg></a>
+  <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="overlay" aria-label="Open menu"><i></i><i></i><i></i></button>
+</header>
+
+<div class="overlay" id="overlay" role="dialog" aria-modal="true" aria-label="Menu">
+  <button class="ol-close" id="menuClose">Close</button>
+  <nav>
+    <a class="ol-link" href="index.html">Home</a>
+    <a class="ol-link" href="introduction.html">A word from Dan &amp; James</a>
+    <a class="ol-link" href="companies.html">Companies</a>
+    <a class="ol-link" href="letters.html" aria-current="page">Letters &amp; writing</a>
+    <a class="ol-link" href="elbow-grease.html">Elbow Grease</a>
+    <a class="ol-link" href="have-a-question.html">Have a question?</a>
+  </nav>
+  <div class="ol-meta">
+    <a href="mailto:hello@gutter.cc">hello@gutter.cc</a>
+    <a href="https://elbowgrease.cc/" target="_blank" rel="noopener noreferrer">elbowgrease.cc &#8599;</a>
+    <span>New York City</span>
+  </div>
+</div>
+
+<!-- ================= HEADER ================= -->
+<section class="sec arch" id="top">
+  <div class="arch-head">
+    <div>
+      <p class="eyebrow rv">
+        <svg class="glyph doodle" viewBox="0 0 64 44" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path style="--i:0" pathLength="1" d="M32,10 C22,4 10,4 4,8 C4,18 4,29 4,37 C11,33 23,33 32,39"/>
+          <path style="--i:1" pathLength="1" d="M32,10 C42,4 54,4 60,8 C60,18 60,29 60,37 C53,33 41,33 32,39"/>
+          <path style="--i:2" pathLength="1" d="M32,11 L32,38"/>
+        </svg>
+        Letters, Writing &amp; Conversations
+      </p>
+      <h1 class="rv" style="--d:1">A fund that <span class="it">writes</span>.</h1>
+      <p class="lead rv" style="--d:2">Quarterly letters to our partners, essays on the markets we invest in &mdash; housing, affordability, the age of AI &mdash; and conversations with the founders building companies of consequence. Everything we&rsquo;ve published, in one place.</p>
+      <p class="count rv" style="--d:3">Twenty-two dispatches &middot; 2021&ndash;2026</p>
+    </div>
+    <div class="arch-art rv" style="--d:2" aria-hidden="true">
+      <svg class="doodle" viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg">
+        <!-- open book — the gutter of the page -->
+        <path style="--i:0" pathLength="1" d="M100,44 C74,30 42,28 16,38 C16,66 16,98 18,124 C44,114 76,114 100,126"/>
+        <path style="--i:0" pathLength="1" d="M100,44 C126,30 158,28 184,38 C184,66 184,98 182,124 C156,114 124,114 100,126"/>
+        <!-- spine / gutter -->
+        <path style="--i:1" pathLength="1" d="M100,45 L100,126"/>
+        <!-- ruled lines, left page -->
+        <path style="--i:2" pathLength="1" d="M32,58 C50,54 72,54 88,56"/>
+        <path style="--i:2" pathLength="1" d="M30,74 C48,70 72,70 88,72"/>
+        <path style="--i:2" pathLength="1" d="M32,90 C50,86 70,86 84,88"/>
+        <!-- ruled lines, right page -->
+        <path style="--i:3" pathLength="1" d="M112,56 C128,54 150,54 168,58"/>
+        <path style="--i:3" pathLength="1" d="M112,72 C128,70 152,70 170,74"/>
+        <path style="--i:3" pathLength="1" d="M116,88 C130,86 150,86 168,90"/>
+        <!-- a small fountain-pen nib resting on the gutter -->
+        <path style="--i:4" pathLength="1" d="M100,20 L112,8 C118,14 120,20 116,28 L104,40"/>
+        <path style="--i:4" pathLength="1" d="M108,24 L100,32"/>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ARCHIVE ================= -->
+<section class="sec archive" id="archive">
+
+  <div class="yr-group rv">
+    <div class="yr">2026</div>
+    <div class="rows">
+      <a class="entry" href="https://www.upstartsmedia.com/p/deep-dive-gutter-elbow-grease-startups" target="_blank" rel="noopener noreferrer" aria-label="Meet Elbow Grease, New York’s Scrappiest, Most Promising Startup Accelerator — Upstarts (opens in a new tab)">
+        <span class="e-date">Jun 18, 2026</span>
+        <span class="e-body">
+          <span class="e-title">Meet Elbow Grease, New York&rsquo;s Scrappiest, Most Promising Startup Accelerator</span>
+        </span>
+        <span class="e-right"><span class="e-tag">Upstarts</span><span class="e-go">&#8599;</span></span>
+      </a>
+      <a class="entry" href="https://open.spotify.com/episode/2Y7iW5l0sJB47U2jKufUci" target="_blank" rel="noopener noreferrer" aria-label="Dan Teran on Investing In Startups Podcast: Gritty Founders, Weird Markets and Vertical AI — Spotify (opens in a new tab)">
+        <span class="e-date">Jan 14, 2026</span>
+        <span class="e-body">
+          <span class="e-title">Investing In Startups: Gritty Founders, Weird Markets and Vertical AI</span>
+          <span class="e-meta"><span class="who">Dan Teran</span> &middot; Podcast</span>
+        </span>
+        <span class="e-right"><span class="e-tag">Spotify</span><span class="e-go">&#8599;</span></span>
+      </a>
+    </div>
+  </div>
+
+  <div class="yr-group rv">
+    <div class="yr">2025</div>
+    <div class="rows">
+      <a class="entry" href="https://www.entrepreneur.com/building-a-business/business-funding/52-emerging-investors-who-want-you-to-pitch-them-now" target="_blank" rel="noopener noreferrer" aria-label="52 Emerging Investors — Entrepreneur (opens in a new tab)">
+        <span class="e-date">Nov 18, 2025</span>
+        <span class="e-body">
+          <span class="e-title">52 Emerging Investors in Entrepreneur Magazine</span>
+        </span>
+        <span class="e-right"><span class="e-tag">Entrepreneur</span><span class="e-go">&#8599;</span></span>
+      </a>
+      <a class="entry" href="https://medium.com/@danteran/introducing-elbow-grease-206130ec056e" target="_blank" rel="noopener noreferrer" aria-label="Introducing Elbow Grease! by Dan Teran — Medium (opens in a new tab)">
+        <span class="e-date">Oct 15, 2025</span>
+        <span class="e-body">
+          <span class="e-title">Introducing Elbow Grease!</span>
+          <span class="e-meta"><span class="who">Dan Teran</span> &middot; Essay</span>
+        </span>
+        <span class="e-right"><span class="e-tag">Medium</span><span class="e-go">&#8599;</span></span>
+      </a>
+      <a class="entry" href="https://www.businessinsider.com/seed-100-best-early-stage-vc-investors-2025-5" target="_blank" rel="noopener noreferrer" aria-label="Dan Teran on Business Insider’s Seed 100, 2025 — Business Insider (opens in a new tab)">
+        <span class="e-date">May 12, 2025</span>
+        <span class="e-body">
+          <span class="e-title">Business Insider Seed 100: Best Early-Stage Investors of 2025</span>
+          <span class="e-meta"><span class="who">Dan Teran</span></span>
+        </span>
+        <span class="e-right"><span class="e-tag">Business Insider</span><span class="e-go">&#8599;</span></span>
+      </a>
+    </div>
+  </div>
+
+  <div class="yr-group rv">
+    <div class="yr">2024</div>
+    <div class="rows">
+      <a class="entry" href="https://hunterwalk.com/2024/09/09/one-thing-you-wish-people-better-understood-about-venture-capital-part-i-featuring-andre-charoo-bill-clerico-ryan-hoover-amy-saper-and-dan-teran/" target="_blank" rel="noopener noreferrer" aria-label="Dan Teran on Hunter Walk’s blog — Hunter Walk (opens in a new tab)">
+        <span class="e-date">Sep 9, 2024</span>
+        <span class="e-body">
+          <span class="e-title">One Thing You Wish People Better Understood About Venture Capital</span>
+          <span class="e-meta"><span class="who">Dan Teran</span> &middot; Guest feature</span>
+        </span>
+        <span class="e-right"><span class="e-tag">Hunter Walk</span><span class="e-go">&#8599;</span></span>
+      </a>
+      <a class="entry" href="https://open.spotify.com/episode/2Jcbtekoealt6JUA5MpbmG" target="_blank" rel="noopener noreferrer" aria-label="Richard Hughes on The Value Add Podcast — Spotify (opens in a new tab)">
+        <span class="e-date">May 8, 2024</span>
+        <span class="e-body">
+          <span class="e-title">Richard Hughes on The Value Add Podcast</span>
+          <span class="e-meta"><span class="who">Richard Hughes</span> &middot; Podcast</span>
+        </span>
+        <span class="e-right"><span class="e-tag">Spotify</span><span class="e-go">&#8599;</span></span>
+      </a>
+      <a class="entry" href="https://www.businessinsider.com/seed-100-best-early-stage-vc-investors-2024-5" target="_blank" rel="noopener noreferrer" aria-label="Dan Teran on Business Insider’s Seed 100, 2024 — Business Insider (opens in a new tab)">
+        <span class="e-date">May 6, 2024</span>
+        <span class="e-body">
+          <span class="e-title">Business Insider Seed 100: Best Early-Stage Investors of 2024</span>
+          <span class="e-meta"><span class="who">Dan Teran</span></span>
+        </span>
+        <span class="e-right"><span class="e-tag">Business Insider</span><span class="e-go">&#8599;</span></span>
+      </a>
+    </div>
+  </div>
+
+  <div class="yr-group rv">
+    <div class="yr">2023</div>
+    <div class="rows">
+      <a class="entry" href="https://open.spotify.com/episode/04689cnhwuFpLmalTfBNSS" target="_blank" rel="noopener noreferrer" aria-label="Dan Teran on Venture Voices with Richard Kerby — Spotify (opens in a new tab)">
+        <span class="e-date">Sep 12, 2023</span>
+        <span class="e-body">
+          <span class="e-title">Dan Teran on Venture Voices with Richard Kerby</span>
+          <span class="e-meta"><span class="who">Dan Teran</span> &middot; Podcast</span>
+        </span>
+        <span class="e-right"><span class="e-tag">Spotify</span><span class="e-go">&#8599;</span></span>
+      </a>
+      <a class="entry" href="https://medium.com/@jamesgettinger/an-exceptional-parrot-why-ai-hasnt-changed-your-life-yet-and-how-to-invest-in-an-era-of-wizardry-fb9483adcf6" target="_blank" rel="noopener noreferrer" aria-label="An Exceptional Parrot: Investing in the Age of AI Wizardry, by James Gettinger — Medium (opens in a new tab)">
+        <span class="e-date">Sep 12, 2023</span>
+        <span class="e-body">
+          <span class="e-title">An Exceptional Parrot: Investing in the Age of AI Wizardry</span>
+          <span class="e-meta"><span class="who">James Gettinger</span> &middot; Essay</span>
+        </span>
+        <span class="e-right"><span class="e-tag">Medium</span><span class="e-go">&#8599;</span></span>
+      </a>
+      <a class="entry" href="https://medium.com/@jamesgettinger/an-exceptional-parrot-why-ai-hasnt-changed-your-life-yet-and-how-to-invest-in-an-era-of-wizardry-fb9483adcf6" target="_blank" rel="noopener noreferrer" aria-label="2023 Quarter Two Limited Partner Letter — Medium (opens in a new tab)">
+        <span class="e-date">Aug 24, 2023</span>
+        <span class="e-body">
+          <span class="e-title">2023 Quarter Two Limited Partner Letter</span>
+          <span class="e-meta"><span class="who">Gutter Capital</span> &middot; LP letter</span>
+        </span>
+        <span class="e-right"><span class="e-tag">Medium</span><span class="e-go">&#8599;</span></span>
+      </a>
+      <a class="entry" href="https://medium.com/@jamesgettinger/the-recession-that-never-came-1888da9b4041" target="_blank" rel="noopener noreferrer" aria-label="The Recession That Never Came, by James Gettinger — Medium (opens in a new tab)">
+        <span class="e-date">Jun 8, 2023</span>
+        <span class="e-body">
+          <span class="e-title">The Recession That Never Came</span>
+          <span class="e-meta"><span class="who">James Gettinger</span> &middot; Essay</span>
+        </span>
+        <span class="e-right"><span class="e-tag">Medium</span><span class="e-go">&#8599;</span></span>
+      </a>
+      <a class="entry" href="https://www.businessinsider.com/the-seed-100-and-seed-30-the-best-early-stage-investors-of-2023-2023-5" target="_blank" rel="noopener noreferrer" aria-label="Dan Teran on Business Insider’s Seed 100, 2023 — Business Insider (opens in a new tab)">
+        <span class="e-date">May 23, 2023</span>
+        <span class="e-body">
+          <span class="e-title">Business Insider Seed 100: Best Early-Stage Investors of 2023</span>
+          <span class="e-meta"><span class="who">Dan Teran</span></span>
+        </span>
+        <span class="e-right"><span class="e-tag">Business Insider</span><span class="e-go">&#8599;</span></span>
+      </a>
+      <a class="entry" href="https://www.fastcompany.com/90896774/gutter-capital-wants-to-upend-the-vc-model-and-its-taking-cues-from-16th-century-sailors" target="_blank" rel="noopener noreferrer" aria-label="Gutter Capital Infinity Fund featured in Fast Company — Fast Company (opens in a new tab)">
+        <span class="e-date">May 16, 2023</span>
+        <span class="e-body">
+          <span class="e-title">Gutter Capital Infinity Fund featured in Fast Company</span>
+        </span>
+        <span class="e-right"><span class="e-tag">Fast Company</span><span class="e-go">&#8599;</span></span>
+      </a>
+      <a class="entry" href="https://open.spotify.com/episode/7gwfVqIE2VVsQs7HtT2aBZ" target="_blank" rel="noopener noreferrer" aria-label="Dealmakers: Dan Teran on selling his company to WeWork and raising $25 million — Spotify (opens in a new tab)">
+        <span class="e-date">Mar 30, 2023</span>
+        <span class="e-body">
+          <span class="e-title">Dealmakers: Selling His Company to WeWork for $220 Million &mdash; and Now Raising $25 Million</span>
+          <span class="e-meta"><span class="who">Dan Teran</span> &middot; Podcast</span>
+        </span>
+        <span class="e-right"><span class="e-tag">Spotify</span><span class="e-go">&#8599;</span></span>
+      </a>
+    </div>
+  </div>
+
+  <div class="yr-group rv">
+    <div class="yr">2022</div>
+    <div class="rows">
+      <a class="entry" href="https://medium.com/@jamesgettinger/rates-are-no-match-for-the-housing-crisis-dd49221ce673" target="_blank" rel="noopener noreferrer" aria-label="Rates are No Match for the Housing Crisis, by James Gettinger — Medium (opens in a new tab)">
+        <span class="e-date">Nov 30, 2022</span>
+        <span class="e-body">
+          <span class="e-title">Rates are No Match for the Housing Crisis</span>
+          <span class="e-meta"><span class="who">James Gettinger</span> &middot; Essay</span>
+        </span>
+        <span class="e-right"><span class="e-tag">Medium</span><span class="e-go">&#8599;</span></span>
+      </a>
+      <a class="entry" href="https://medium.com/@jamesgettinger/what-does-gambling-have-to-do-with-investing-3e1270ebebe2" target="_blank" rel="noopener noreferrer" aria-label="On Gambling and Investing, by James Gettinger — Medium (opens in a new tab)">
+        <span class="e-date">Sep 28, 2022</span>
+        <span class="e-body">
+          <span class="e-title">On Gambling and Investing</span>
+          <span class="e-meta"><span class="who">James Gettinger</span> &middot; Essay</span>
+        </span>
+        <span class="e-right"><span class="e-tag">Medium</span><span class="e-go">&#8599;</span></span>
+      </a>
+      <a class="entry" href="https://medium.com/@rphfrombrooklyn/getting-back-in-the-kitchen-f128f8306f0a" target="_blank" rel="noopener noreferrer" aria-label="Getting Back in the Kitchen, by Richard Hughes — Medium (opens in a new tab)">
+        <span class="e-date">Jul 21, 2022</span>
+        <span class="e-body">
+          <span class="e-title">Getting Back in the Kitchen</span>
+          <span class="e-meta"><span class="who">Richard Hughes</span> &middot; Essay</span>
+        </span>
+        <span class="e-right"><span class="e-tag">Medium</span><span class="e-go">&#8599;</span></span>
+      </a>
+      <a class="entry" href="https://open.spotify.com/episode/4JZWW5wPth8pCYIc29UgYM" target="_blank" rel="noopener noreferrer" aria-label="Okay Computer: A Conversation with Dan Teran and Ryan Denehy — Spotify (opens in a new tab)">
+        <span class="e-date">May 24, 2022</span>
+        <span class="e-body">
+          <span class="e-title">Okay Computer: A Conversation with Dan Teran &amp; Ryan Denehy</span>
+          <span class="e-meta">Podcast</span>
+        </span>
+        <span class="e-right"><span class="e-tag">Spotify</span><span class="e-go">&#8599;</span></span>
+      </a>
+      <a class="entry" href="https://medium.com/@danteran/things-you-wont-regret-609c0b5da245" target="_blank" rel="noopener noreferrer" aria-label="Things You Won’t Regret: A Letter to Our Founders, by Dan Teran — Medium (opens in a new tab)">
+        <span class="e-date">May 16, 2022</span>
+        <span class="e-body">
+          <span class="e-title">Things You Won&rsquo;t Regret: A Letter to Our Founders</span>
+          <span class="e-meta"><span class="who">Dan Teran</span> &middot; Letter</span>
+        </span>
+        <span class="e-right"><span class="e-tag">Medium</span><span class="e-go">&#8599;</span></span>
+      </a>
+      <a class="entry" href="https://open.spotify.com/episode/5BlNKGC6NTUmBfix6Lpzrk" target="_blank" rel="noopener noreferrer" aria-label="Okay Computer: A Conversation with Dan Teran — Spotify (opens in a new tab)">
+        <span class="e-date">Apr 13, 2022</span>
+        <span class="e-body">
+          <span class="e-title">Okay Computer: A Conversation with Dan Teran</span>
+          <span class="e-meta"><span class="who">Dan Teran</span> &middot; Podcast</span>
+        </span>
+        <span class="e-right"><span class="e-tag">Spotify</span><span class="e-go">&#8599;</span></span>
+      </a>
+    </div>
+  </div>
+
+  <div class="yr-group rv">
+    <div class="yr">2021</div>
+    <div class="rows">
+      <a class="entry" href="https://docsend.com/view/tbtvmf3se9ye7psw" target="_blank" rel="noopener noreferrer" aria-label="Gutter Capital Fund I Investment Memo — DocSend (opens in a new tab)">
+        <span class="e-date">Oct 1, 2021</span>
+        <span class="e-body">
+          <span class="e-title">Gutter Capital Fund I Investment Memo</span>
+          <span class="e-meta">Memo</span>
+        </span>
+        <span class="e-right"><span class="e-tag">DocSend</span><span class="e-go">&#8599;</span></span>
+      </a>
+    </div>
+  </div>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+  <span class="fm">Gutter Capital &middot; New York City</span>
+  <nav style="display:flex;gap:26px;flex-wrap:wrap;align-items:center">
+    <a href="index.html">Home</a>
+    <a href="companies.html">Companies</a>
+    <a href="have-a-question.html">Have a question?</a>
+    <a href="mailto:hello@gutter.cc">hello@gutter.cc</a>
+  </nav>
+</footer>
+
+<script defer src="assets/site.js"></script>
+<style>.ribbon,.sb-badge{display:none!important} body{padding-bottom:44px}</style>
+<div style="position:fixed;left:0;right:0;bottom:0;z-index:2147483647;background:#111110;color:#f4f1ea;font:12px/1.6 system-ui,sans-serif;text-align:center;padding:9px 16px;">Unsolicited concept redesign by Angara — not affiliated with Gutter Capital. See the official site → <a href="https://www.gutter.cc" target="_blank" rel="noopener" style="color:#f4f1ea;text-decoration:underline;">gutter.cc</a></div>
+</body>
+</html>

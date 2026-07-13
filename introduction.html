@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A Word from Dan &amp; James — Gutter Capital</title>
+<meta name="description" content="A word from Dan Teran & James Gettinger — the founders' letter behind Gutter Capital, a New York City venture firm backing exceptional founders tackling the world's toughest problems: affordability, economic mobility, and sustainability.">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTMiIGZpbGw9IiMxMTExMTAiLz48dGV4dCB4PSIzMiIgeT0iNDYiIGZvbnQtZmFtaWx5PSJHZW9yZ2lhLFRpbWVzIE5ldyBSb21hbixzZXJpZiIgZm9udC1zaXplPSI0NCIgZm9udC13ZWlnaHQ9IjYwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2Y0ZjFlYSI+RzwvdGV4dD48L3N2Zz4=">
+<style>
+/* page-scoped — letter page only; all values pull from the shared :root tokens */
+.letter-page{padding-top:max(calc(var(--sec-pad) + 46px),calc(var(--wm-big) + 110px))}
+.letter-page .page-title{max-width:15ch;margin:0;font-size:var(--h1)}
+.letter-page .lead{margin-top:22px;max-width:46ch;color:var(--muted);font-size:var(--h6);letter-spacing:.02em}
+.letter-page .salute{margin-top:58px}
+.letter-page .lead-in{margin-bottom:.2em}
+.letter-page .sig .signoff{
+  font-family:var(--serif);font-style:italic;font-weight:360;
+  font-size:var(--h3);line-height:var(--lh-tight);margin:0 0 16px;
+}
+.letter-coda{
+  margin-top:70px;padding-top:44px;border-top:1px solid var(--faint);
+  max-width:60ch;position:relative;
+}
+.letter-coda .k{font-size:var(--eyebrow);letter-spacing:.3em;text-transform:uppercase;color:var(--muted)}
+.letter-coda .promise{
+  margin-top:20px;font-family:var(--serif);font-style:italic;font-weight:340;
+  font-size:var(--h4);line-height:1.5;color:var(--muted);max-width:42ch;
+}
+.letter-coda .cta-row{margin-top:32px;display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.letter-coda .plane{position:absolute;right:0;bottom:-4px;width:clamp(96px,12vw,150px);opacity:.85}
+@media(max-width:980px){ .letter-coda .plane{display:none} }
+</style>
+<script>
+/* pre-paint: QA flag only — html.anim is added by site.js inside rAF */
+(function(){
+  try{
+    var q = new URLSearchParams(location.search);
+    if(q.get('static')==='1'){ document.documentElement.classList.add('static'); }
+    var sh = parseInt(q.get('shift')||'0',10);
+    if(sh>0){
+      var st = document.createElement('style');
+      st.textContent = 'body{transform:translateY(-'+sh+'px)} .nav,.sb-badge,.ribbon{position:absolute!important}';
+      document.head.appendChild(st);
+    }
+  }catch(e){}
+})();
+</script>
+</head>
+<body>
+
+<!-- hand-drawn wobble filter for every doodle -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <filter id="rough" x="-8%" y="-8%" width="116%" height="116%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.013 0.021" numOctaves="2" seed="11" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="4.5"/>
+    </filter>
+    <!-- pen-tremble variants — the .doodle CSS boils through these so every line keeps lightly scratching -->
+    <filter id="rough2" x="-8%" y="-8%" width="116%" height="116%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.0135 0.0205" numOctaves="2" seed="3" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="4.9"/>
+    </filter>
+    <filter id="rough3" x="-8%" y="-8%" width="116%" height="116%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.0125 0.0215" numOctaves="2" seed="24" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="4.2"/>
+    </filter>
+    <filter id="rough4" x="-8%" y="-8%" width="116%" height="116%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.013 0.021" numOctaves="2" seed="8" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="4.7"/>
+    </filter>
+  </defs>
+</svg>
+
+<div class="sb-badge">Storyboard</div>
+<div class="ribbon">#52 Gutter Capital &middot; A word from Dan &amp; James &middot; Ref &mdash; Robin Capital</div>
+
+<header class="nav">
+  <a class="wordmark" href="index.html" aria-label="Gutter Capital — home"><span class="cap">G</span><span class="sc">UTTER</span><svg class="wm-line" viewBox="0 0 200 10" aria-hidden="true" focusable="false"><path pathLength="1" d="M4,6.4 C36,3.2 78,7.6 118,5 C148,3.2 176,6 196,4.4"/></svg></a>
+  <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="overlay" aria-label="Open menu"><i></i><i></i><i></i></button>
+</header>
+
+<div class="overlay" id="overlay" role="dialog" aria-modal="true" aria-label="Menu">
+  <button class="ol-close" id="menuClose">Close</button>
+  <nav>
+    <a class="ol-link" href="index.html">Home</a>
+    <a class="ol-link" href="introduction.html" aria-current="page">A word from Dan &amp; James</a>
+    <a class="ol-link" href="companies.html">Companies</a>
+    <a class="ol-link" href="letters.html">Letters &amp; writing</a>
+    <a class="ol-link" href="elbow-grease.html">Elbow Grease</a>
+    <a class="ol-link" href="have-a-question.html">Have a question?</a>
+  </nav>
+  <div class="ol-meta">
+    <a href="mailto:hello@gutter.cc">hello@gutter.cc</a>
+    <a href="https://elbowgrease.cc/" target="_blank" rel="noopener noreferrer">elbowgrease.cc &#8599;</a>
+    <span>New York City</span>
+  </div>
+</div>
+
+<!-- ================= THE LETTER (full-length) ================= -->
+<main>
+<section class="sec letter letter-page" id="letter">
+
+  <p class="eyebrow rv">
+    <svg class="glyph doodle" viewBox="0 0 64 44" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <path style="--i:0" pathLength="1" d="M5,8 C20,6 46,6 59,8 C61,18 61,30 59,37 C42,39 20,39 5,37 C3,28 3,16 5,8"/>
+      <path style="--i:1" pathLength="1" d="M6,9 C16,18 26,24 32,24 C38,24 48,18 58,9"/>
+    </svg>
+    A word from Dan &amp; James
+  </p>
+
+  <h1 class="page-title rv" style="--d:1">A letter from <span class="it">Dan &amp; James</span></h1>
+  <p class="lead rv" style="--d:2">We publish our letters. This is the one we start with &mdash; the reason Gutter Capital exists, in our own words.</p>
+
+  <p class="salute rv" style="--d:3">Dear Friends,</p>
+
+  <p class="body rv reading" style="--d:4">We built Gutter Capital to back exceptional founders tackling the world's toughest problems. We focus on issues of <b>affordability</b>, <b>economic mobility</b>, and <b>sustainability</b> &mdash; the ones that, if we do not solve them now, we are sunk.</p>
+
+  <p class="body lead-in rv reading" style="--d:5">We got into this business to build</p>
+
+  <h2 class="pull rv" style="--d:5">&ldquo;companies of <span class="it">consequence</span>.&rdquo;</h2>
+
+  <p class="body rv reading" style="--d:6">We are builders at our core. We show up early, stay late, and work hard alongside our founding teams. We develop founders into leaders of disciplined organizations. We've done it before. We know that being a founder is a lonely road, and that excellence comes at a cost &mdash; we are here to share the load.</p>
+
+  <p class="body rv reading" style="--d:6">Gutter Capital is a collective undertaking. We are grateful for a community of investors and entrepreneurs, aligned in values, who choose to build together. <b>Great relationships compound over time.</b> With each new investment we have the opportunity to meet lifelong collaborators. Many of our portfolio founders were our colleagues in the past &mdash; and will be our partners in the future.</p>
+
+  <p class="body rv reading" style="--d:7">We stand up for what we believe in, and we want to work with founders who do the same. Life is too short to settle for less.</p>
+
+  <p class="body close rv reading" style="--d:7">If this all sounds good to you, we would love to hear from you.</p>
+
+  <div class="sig rv" style="--d:8">
+    <p class="signoff">Best,</p>
+    <p class="names">Dan Teran &amp; James Gettinger</p>
+    <svg class="doodle" viewBox="0 0 170 22" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <path style="--i:0" pathLength="1" d="M4,14 C40,4 60,20 84,10 C100,3 118,17 164,8"/>
+    </svg>
+    <p class="roles">New York City &middot; Gutter Capital</p>
+  </div>
+
+  <!-- contact coda — the real hello@gutter.cc promise -->
+  <div class="letter-coda rv" style="--d:9">
+    <p class="k">Write to us</p>
+    <p class="promise">&ldquo;Personalized e-mails will receive a prompt reply. Spam will be marked as spam.&rdquo;</p>
+    <div class="cta-row">
+      <a class="pill" href="mailto:hello@gutter.cc">hello@gutter.cc</a>
+      <a class="pill" href="index.html#companies">See the companies</a>
+    </div>
+
+    <svg class="plane doodle" viewBox="0 0 96 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <path style="--i:0" pathLength="1" d="M6,50 L84,8"/>
+      <path style="--i:1" pathLength="1" d="M84,8 L40,38 L46,56 L84,8"/>
+      <path style="--i:2" pathLength="1" d="M6,50 L40,38"/>
+      <path style="--i:3" pathLength="1" d="M10,58 C16,60 20,55 27,57" stroke-dasharray="3 6"/>
+    </svg>
+  </div>
+
+</section>
+</main>
+
+<footer class="footer">
+  <a class="wordmark" href="index.html" aria-label="Gutter Capital"><span class="cap">G</span><span class="sc">UTTER</span></a>
+  <p class="fm">Quarterly letters, periodical writing &amp; conversations</p>
+  <p class="fm">New York City &middot; <a href="mailto:hello@gutter.cc">hello@gutter.cc</a> &middot; &copy; 2026 Gutter Capital</p>
+</footer>
+
+<script defer src="assets/site.js"></script>
+<style>.ribbon,.sb-badge{display:none!important} body{padding-bottom:44px}</style>
+<div style="position:fixed;left:0;right:0;bottom:0;z-index:2147483647;background:#111110;color:#f4f1ea;font:12px/1.6 system-ui,sans-serif;text-align:center;padding:9px 16px;">Unsolicited concept redesign by Angara — not affiliated with Gutter Capital. See the official site → <a href="https://www.gutter.cc" target="_blank" rel="noopener" style="color:#f4f1ea;text-decoration:underline;">gutter.cc</a></div>
+</body>
+</html>

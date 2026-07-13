@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Elbow Grease — a Gutter Capital accelerator in Chinatown, NYC</title>
+<meta name="description" content="Elbow Grease is a small-batch, founder-led accelerator by Gutter Capital in Chinatown, NYC. $300,000 for 9% on a YC SAFE, no fees. Ten weeks, Sept 15 – Nov 19, 2026. Applications close July 31, 2026.">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTMiIGZpbGw9IiMxMTExMTAiLz48dGV4dCB4PSIzMiIgeT0iNDYiIGZvbnQtZmFtaWx5PSJHZW9yZ2lhLFRpbWVzIE5ldyBSb21hbixzZXJpZiIgZm9udC1zaXplPSI0NCIgZm9udC13ZWlnaHQ9IjYwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2Y0ZjFlYSI+RzwvdGV4dD48L3N2Zz4=">
+<script>
+/* pre-paint: QA flag only — html.anim is added in the tail, inside rAF */
+(function(){
+  try{
+    var q = new URLSearchParams(location.search);
+    if(q.get('static')==='1'){
+      document.documentElement.classList.add('static');
+    }
+    var sh = parseInt(q.get('shift')||'0',10);
+    if(sh>0){
+      var st = document.createElement('style');
+      st.textContent = 'body{transform:translateY(-'+sh+'px)} .nav,.sb-badge,.ribbon{position:absolute!important}';
+      document.head.appendChild(st);
+    }
+  }catch(e){}
+})();
+</script>
+</head>
+<body>
+
+<!-- hand-drawn wobble filter for every doodle -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <filter id="rough" x="-8%" y="-8%" width="116%" height="116%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.013 0.021" numOctaves="2" seed="11" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="4.5"/>
+    </filter>
+    <!-- pen-tremble variants — the .doodle CSS boils through these so every line keeps lightly scratching -->
+    <filter id="rough2" x="-8%" y="-8%" width="116%" height="116%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.0135 0.0205" numOctaves="2" seed="3" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="4.9"/>
+    </filter>
+    <filter id="rough3" x="-8%" y="-8%" width="116%" height="116%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.0125 0.0215" numOctaves="2" seed="24" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="4.2"/>
+    </filter>
+    <filter id="rough4" x="-8%" y="-8%" width="116%" height="116%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.013 0.021" numOctaves="2" seed="8" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="4.7"/>
+    </filter>
+  </defs>
+</svg>
+
+<div class="sb-badge">Storyboard</div>
+<div class="ribbon">#52 Gutter Capital &middot; Elbow Grease &middot; Ref &mdash; Robin Capital</div>
+
+<header class="nav">
+  <a class="wordmark" href="index.html" aria-label="Gutter Capital — home"><span class="cap">G</span><span class="sc">UTTER</span><svg class="wm-line" viewBox="0 0 200 10" aria-hidden="true" focusable="false"><path pathLength="1" d="M4,6.4 C36,3.2 78,7.6 118,5 C148,3.2 176,6 196,4.4"/></svg></a>
+  <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="overlay" aria-label="Open menu"><i></i><i></i><i></i></button>
+</header>
+
+<div class="overlay" id="overlay" role="dialog" aria-modal="true" aria-label="Menu">
+  <button class="ol-close" id="menuClose">Close</button>
+  <nav>
+    <a class="ol-link" href="index.html">Home</a>
+    <a class="ol-link" href="introduction.html">A word from Dan &amp; James</a>
+    <a class="ol-link" href="companies.html">Companies</a>
+    <a class="ol-link" href="letters.html">Letters &amp; writing</a>
+    <a class="ol-link" href="elbow-grease.html" aria-current="page">Elbow Grease</a>
+    <a class="ol-link" href="have-a-question.html">Have a question?</a>
+  </nav>
+  <div class="ol-meta">
+    <a href="mailto:hello@gutter.cc">hello@gutter.cc</a>
+    <a href="https://elbowgrease.cc/" target="_blank" rel="noopener noreferrer">elbowgrease.cc &#8599;</a>
+    <span>Chinatown, New York City</span>
+  </div>
+</div>
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="top">
+  <div class="hero-inner">
+    <div class="hero-art rv" aria-hidden="true">
+      <svg class="doodle" id="heroDoodle" viewBox="0 0 440 480" xmlns="http://www.w3.org/2000/svg">
+      <!-- wrench head (open-end) -->
+      <path style="--i:0" pathLength="1" d="M298,142 C270,120 268,80 298,60 C316,47 342,50 357,63 L337,85 C328,94 330,108 341,114 L365,96 C374,114 368,134 349,145 C333,154 312,152 300,143"/>
+      <!-- shaft sides -->
+      <path style="--i:1" pathLength="1" d="M300,146 C270,190 240,238 216,282"/>
+      <path style="--i:1" pathLength="1" d="M330,158 C302,200 272,248 248,292"/>
+      <!-- fist: closed hand around the shaft -->
+      <path style="--i:2" pathLength="1" d="M152,306 C148,288 160,274 178,272 C187,262 205,259 215,268 C227,263 241,269 245,281 C256,286 260,299 253,310 C252,330 238,345 217,348 C196,352 172,345 160,331 C152,323 149,314 152,306"/>
+      <!-- grip fingers wrapping the handle -->
+      <path style="--i:3" pathLength="1" d="M176,286 C188,282 202,284 212,292"/>
+      <path style="--i:3" pathLength="1" d="M172,304 C186,300 202,303 215,312"/>
+      <path style="--i:3" pathLength="1" d="M177,322 C190,319 204,322 215,330"/>
+      <!-- thumb over the top -->
+      <path style="--i:3" pathLength="1" d="M168,283 C175,272 191,269 202,277 C208,282 209,290 203,295"/>
+      <!-- forearm -->
+      <path style="--i:4" pathLength="1" d="M158,334 C132,358 110,388 94,420"/>
+      <path style="--i:4" pathLength="1" d="M218,350 C198,378 184,406 176,438"/>
+      <!-- rolled cuff -->
+      <path style="--i:5" pathLength="1" d="M96,412 C112,400 126,410 140,400 C154,390 166,400 178,392"/>
+      <path style="--i:5" pathLength="1" d="M90,428 C106,416 122,426 136,416 C150,406 164,416 176,408"/>
+      <!-- effort marks -->
+      <path style="--i:6" pathLength="1" d="M381,52 L399,34"/>
+      <path style="--i:6" pathLength="1" d="M396,84 L420,76"/>
+      <path style="--i:6" pathLength="1" d="M352,32 L358,12"/>
+      <!-- sweat drops -->
+      <path style="--i:7" pathLength="1" d="M272,322 C267,330 267,337 272,339 C277,337 277,330 272,322"/>
+      <path style="--i:7" pathLength="1" d="M290,346 C286,352 286,358 290,360 C294,358 294,352 290,346"/>
+      <!-- little spark -->
+      <path style="--i:7" pathLength="1" d="M252,196 L252,184 M246,190 L258,190"/>
+    </svg>
+    </div>
+    <p class="eyebrow rv" style="--d:2">An accelerator by Gutter Capital &middot; Chinatown, NYC</p>
+    <h1 class="rv" style="--d:3"><span class="it">Elbow Grease.</span></h1>
+    <p class="sub rv" style="--d:4">A small-batch, founder-led accelerator for founders doing their life's work. Building over pitching, from day one.</p>
+    <div class="cta-row rv" style="--d:5">
+      <a class="pill" href="https://forms.gutter.cc/eg0002-application" target="_blank" rel="noopener noreferrer">Apply to Elbow Grease</a>
+      <a class="pill" href="https://elbowgrease.cc/" target="_blank" rel="noopener noreferrer">elbowgrease.cc &#8599;</a>
+    </div>
+    <p class="fund-note rv" style="--d:6"><span class="tick" aria-hidden="true"></span> <b>Applications close July 31, 2026</b> &middot; Fund III just closed at $75M</p>
+  </div>
+
+  <p class="vlabel" aria-hidden="true">Building over pitching</p>
+
+  <p class="scroll-cue rv" style="--d:5" aria-hidden="true">
+    <svg class="doodle" viewBox="0 0 24 60" xmlns="http://www.w3.org/2000/svg">
+      <path style="--i:0" pathLength="1" d="M12,4 C8,16 16,24 12,36 C10,42 14,46 12,52"/>
+      <path style="--i:1" pathLength="1" d="M5,45 L12,55 L19,45"/>
+    </svg>
+    <span>What it is</span>
+  </p>
+</section>
+
+<!-- ================= THE MANIFESTO (letter styling) ================= -->
+<section class="sec letter" id="why">
+  <p class="eyebrow rv">
+    <svg class="glyph doodle" viewBox="0 0 64 44" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <path style="--i:0" pathLength="1" d="M5,8 C20,6 46,6 59,8 C61,18 61,30 59,37 C42,39 20,39 5,37 C3,28 3,16 5,8"/>
+      <path style="--i:1" pathLength="1" d="M6,9 C16,18 26,24 32,24 C38,24 48,18 58,9"/>
+    </svg>
+    Why we built it
+  </p>
+
+  <p class="salute rv" style="--d:1">A different kind of accelerator.</p>
+
+  <p class="body rv reading" style="--d:2">Elbow Grease is built for founders doing their life's work &mdash; not for founders perfecting a pitch. This is not a finishing school to teach you how to fundraise.</p>
+
+  <h2 class="pull rv" style="--d:3">This is where you come to <span class="it">build a business</span> with people who&rsquo;ve done it before.</h2>
+
+  <p class="body rv reading" style="--d:4">Ten weeks, in one room, on Canal Street. Success is measured in hires made, customers closed, and products launched &mdash; real, measurable results in ten weeks. Not the polish of a deck.</p>
+
+  <p class="body close rv reading" style="--d:5">It is what it looks like when your investors roll up their sleeves.</p>
+
+  <div class="sig rv" style="--d:6">
+    <p class="names">Dan &amp; James</p>
+    <svg class="doodle" viewBox="0 0 170 22" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <path style="--i:0" pathLength="1" d="M4,14 C40,4 60,20 84,10 C100,3 118,17 164,8"/>
+    </svg>
+    <p class="roles">Dan Teran &amp; James Gettinger &middot; Gutter Capital</p>
+  </div>
+</section>
+
+<!-- ================= THE DEAL (elbow styling: epigraph + terms grid) ================= -->
+<section class="sec elbow" id="deal">
+  <svg class="elbow-art doodle" viewBox="0 0 90 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <!-- NYC water tower -->
+    <path style="--i:0" pathLength="1" d="M30,56 L30,30 M60,56 L60,30"/>
+    <path style="--i:1" pathLength="1" d="M30,56 C38,61 52,61 60,56 M30,30 C38,26 52,26 60,30"/>
+    <path style="--i:2" pathLength="1" d="M27,30 L45,10 L63,30"/>
+    <path style="--i:3" pathLength="1" d="M45,10 L45,2 L52,5"/>
+    <path style="--i:4" pathLength="1" d="M33,92 L36,58 M57,92 L54,58 M35,70 L55,84 M55,70 L35,84"/>
+    <path style="--i:5" pathLength="1" d="M18,92 L74,92"/>
+  </svg>
+
+  <p class="eyebrow rv">
+    <svg class="glyph doodle" viewBox="0 0 64 44" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <path style="--i:0" pathLength="1" d="M8,36 L34,10 C31,4 36,0 41,2 L38,8 L44,12 L50,8 C53,13 48,18 42,16 L16,42"/>
+      <path style="--i:1" pathLength="1" d="M12,30 L20,38"/>
+    </svg>
+    The deal
+  </p>
+  <h2 class="rv" style="--d:1">$300,000 for 9%. No fees. <span class="it">No games.</span></h2>
+
+  <blockquote class="epigraph rv" style="--d:2">
+    &ldquo;Two or three brawny Fellows in a Corner, with mere Ink and Elbow-grease, do more Harm than an Hundred systematical Divines with their sweaty Preaching.&rdquo;
+    <footer>&mdash; Andrew Marvell, 1672 &middot; the epigraph the program opens with</footer>
+  </blockquote>
+
+  <div class="grid">
+    <div class="cell rv" style="--d:2"><p class="k">The check</p><p class="v">$300K on a YC SAFE</p></div>
+    <div class="cell rv" style="--d:3"><p class="k">The equity</p><p class="v">9% post-money</p></div>
+    <div class="cell rv" style="--d:4"><p class="k">The shape</p><p class="v">10 weeks &middot; 10&ndash;15 companies</p></div>
+    <div class="cell hot rv" style="--d:5"><p class="k">The deadline</p><p class="v">July 31, 2026</p></div>
+  </div>
+
+  <p class="eg-note rv" style="--d:5">Sept 15 &ndash; Nov 19, 2026 &middot; Gutter HQ on Canal Street &middot; minimum 5 days a week on-site &middot; no fees, no additional equity &middot; follow-on aim of $1&ndash;2M pre-seed on milestones. Apply if you&rsquo;ve raised and burned less than $2M &mdash; and if you&rsquo;re here for <span class="it">building over pitching, from day one.</span></p>
+
+  <div class="cta-row rv" style="--d:6">
+    <a class="pill" href="https://forms.gutter.cc/eg0002-application" target="_blank" rel="noopener noreferrer">Apply to Elbow Grease</a>
+    <a class="pill" href="https://elbowgrease.cc/" target="_blank" rel="noopener noreferrer">elbowgrease.cc &#8599;</a>
+  </div>
+</section>
+
+<!-- ================= BY THE NUMBERS (fund styling + count-ups) ================= -->
+<section class="sec fund" id="numbers">
+  <p class="eyebrow rv">
+    <svg class="glyph doodle" viewBox="0 0 64 44" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <path style="--i:0" pathLength="1" d="M6,38 L24,34 L22,26 L40,22 L38,14 L54,10"/>
+      <path style="--i:1" pathLength="1" d="M47,4 L56,9 L51,18"/>
+    </svg>
+    By the numbers
+  </p>
+  <h2 class="rv" style="--d:1">Small by <span class="it">design.</span></h2>
+
+  <div class="funds-row">
+    <div class="f now rv" style="--d:2">
+      <p class="lbl">Investment</p>
+      <p class="num">$<span class="cnt" data-to="300">300</span>K</p>
+      <p class="when">On a post-money YC SAFE</p>
+      <svg class="steps doodle" viewBox="0 0 120 90" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path style="--i:0" pathLength="1" d="M6,82 C28,78 34,80 44,70 C52,62 50,58 62,52 C72,47 74,42 82,32 C88,25 94,20 102,14"/>
+        <path style="--i:1" pathLength="1" d="M92,10 L106,10 L104,24"/>
+      </svg>
+    </div>
+    <div class="f rv" style="--d:3">
+      <p class="lbl">Equity</p>
+      <p class="num"><span class="cnt" data-to="9">9</span>%</p>
+      <p class="when">No fees, no more</p>
+    </div>
+    <div class="f rv" style="--d:4">
+      <p class="lbl">Program</p>
+      <p class="num"><span class="cnt" data-to="10">10</span></p>
+      <p class="when">Weeks, one room</p>
+    </div>
+    <div class="f rv" style="--d:5">
+      <p class="lbl">Cohort</p>
+      <p class="num">10&ndash;15</p>
+      <p class="when">Companies, max</p>
+    </div>
+  </div>
+
+  <p class="foot rv" style="--d:5">One workshop a week, capped at four hours. Founders should expect to work a minimum of 60 hours &mdash; the other 56 are yours, to build. Our goal is to make you successful enough to warrant a $1&ndash;2M pre-seed from Gutter Capital.</p>
+</section>
+
+<!-- ================= WHAT YOU GET (values styling) ================= -->
+<section class="sec values" id="support">
+  <p class="eyebrow rv">
+    <svg class="glyph doodle" viewBox="0 0 64 44" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <path style="--i:0" pathLength="1" d="M10,34 C10,20 22,12 32,12 C42,12 54,20 54,34"/>
+      <path style="--i:1" pathLength="1" d="M4,36 L60,36"/>
+      <path style="--i:2" pathLength="1" d="M32,8 L32,2 M14,12 L10,7 M50,12 L54,7"/>
+    </svg>
+    What you get
+  </p>
+  <h2 class="rv" style="--d:1">Investors who <span class="it">roll up their sleeves.</span></h2>
+
+  <div class="v-list">
+    <div class="virtue rv" style="--d:1">
+      <svg class="glyph doodle" viewBox="0 0 44 44" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path style="--i:0" pathLength="1" d="M8,30 C8,19 36,19 36,30"/>
+        <path style="--i:1" pathLength="1" d="M4,31 L40,31"/>
+        <path style="--i:2" pathLength="1" d="M22,10 L22,4 M10,14 L6,10 M34,14 L38,10"/>
+      </svg>
+      <h3>Dan &amp; James, in the room.</h3>
+      <p>You work directly with Gutter&rsquo;s partners &mdash; operators who built and sold companies (Managed by Q &rarr; WeWork), not passive check-writers. One partner is matched to you for the whole program.</p>
+    </div>
+    <div class="virtue rv" style="--d:2">
+      <svg class="glyph doodle" viewBox="0 0 44 44" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path style="--i:0" pathLength="1" d="M22,24 C22,20 28,20 28,24 C28,30 16,30 16,22 C16,12 34,12 34,24 C34,36 10,36 10,22"/>
+      </svg>
+      <h3>A founder-mentor, one-to-one.</h3>
+      <p>Matched with a founder who has raised through Series B or navigated a successful exit &mdash; people who&rsquo;ve been exactly where you are. Past mentors include the founders of Bikky, Opus, Forerunner, Electric and Order.co.</p>
+    </div>
+    <div class="virtue rv" style="--d:3">
+      <svg class="glyph doodle" viewBox="0 0 44 44" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path style="--i:0" pathLength="1" d="M28,6 C15,10 13,32 28,38 C18,37 8,29 10,18 C12,10 20,6 28,6"/>
+        <path style="--i:1" pathLength="1" d="M34,9 L34,17 M30,13 L38,13"/>
+      </svg>
+      <h3>Talent, design &amp; counsel on tap.</h3>
+      <p>Richard Hughes (Head of Talent) has hired 100+ across the portfolio at 80% retention. Vince Li (Head of Design) leads product craft. And direct access to Agatha Kluk, Partner at Orrick, as in-house counsel throughout.</p>
+    </div>
+    <div class="virtue rv" style="--d:4">
+      <svg class="glyph doodle" viewBox="0 0 44 44" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path style="--i:0" pathLength="1" d="M10,6 L34,6 M10,38 L34,38"/>
+        <path style="--i:1" pathLength="1" d="M12,7 C12,18 32,26 32,37 M32,7 C32,18 12,26 12,37"/>
+        <circle class="dot" style="--i:2" cx="22" cy="33" r="1.6"/>
+      </svg>
+      <h3>A desk that stays yours.</h3>
+      <p>Every week closes with a private, candid fireside &mdash; a technology leader, founders only. And Elbow Grease companies are welcome to keep working out of Gutter HQ for as long as they like.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FAQ (values styling, hand-drawn ? glyph) ================= -->
+<section class="sec values" id="faq">
+  <p class="eyebrow rv">
+    <svg class="glyph doodle" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <path style="--i:0" pathLength="1" d="M14,17 C14,7 40,7 40,19 C40,29 27,28 27,37"/>
+      <circle class="dot" style="--i:1" cx="27" cy="43" r="1.7"/>
+    </svg>
+    Straight answers
+  </p>
+  <h2 class="rv" style="--d:1">Before you <span class="it">apply.</span></h2>
+
+  <div class="v-list">
+    <div class="virtue rv" style="--d:1">
+      <svg class="glyph doodle" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path style="--i:0" pathLength="1" d="M14,17 C14,7 40,7 40,19 C40,29 27,28 27,37"/>
+        <circle class="dot" style="--i:1" cx="27" cy="43" r="1.7"/>
+      </svg>
+      <h3>Who should apply?</h3>
+      <p>Any founding team &mdash; so long as you&rsquo;ve found a problem worth devoting your career to solving. We won&rsquo;t fund companies that are competitive with each other at the time we invest.</p>
+    </div>
+    <div class="virtue rv" style="--d:2">
+      <svg class="glyph doodle" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path style="--i:0" pathLength="1" d="M14,17 C14,7 40,7 40,19 C40,29 27,28 27,37"/>
+        <circle class="dot" style="--i:1" cx="27" cy="43" r="1.7"/>
+      </svg>
+      <h3>What are the terms?</h3>
+      <p>$300,000 for 9% ownership, on a post-money YC SAFE. No fees, no additional equity, ever.</p>
+    </div>
+    <div class="virtue rv" style="--d:3">
+      <svg class="glyph doodle" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path style="--i:0" pathLength="1" d="M14,17 C14,7 40,7 40,19 C40,29 27,28 27,37"/>
+        <circle class="dot" style="--i:1" cx="27" cy="43" r="1.7"/>
+      </svg>
+      <h3>Do I need to be in NYC?</h3>
+      <p>Yes &mdash; you need to work out of Gutter HQ on Canal Street at least five days a week during the program. Special circumstance? We&rsquo;re happy to discuss. Housing isn&rsquo;t provided; the investment funds salaries and relocation.</p>
+    </div>
+    <div class="virtue rv" style="--d:4">
+      <svg class="glyph doodle" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path style="--i:0" pathLength="1" d="M14,17 C14,7 40,7 40,19 C40,29 27,28 27,37"/>
+        <circle class="dot" style="--i:1" cx="27" cy="43" r="1.7"/>
+      </svg>
+      <h3>Can solo founders apply?</h3>
+      <p>Yes. We&rsquo;re open to solo founders, and in some cases can help you recruit a co-founder if that&rsquo;s what you&rsquo;re looking for.</p>
+    </div>
+    <div class="virtue rv" style="--d:5">
+      <svg class="glyph doodle" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path style="--i:0" pathLength="1" d="M14,17 C14,7 40,7 40,19 C40,29 27,28 27,37"/>
+        <circle class="dot" style="--i:1" cx="27" cy="43" r="1.7"/>
+      </svg>
+      <h3>How much can I have raised?</h3>
+      <p>Anyone is welcome to apply, at any stage. But we&rsquo;re unlikely to seriously consider teams that have raised and burned more than $2M.</p>
+    </div>
+    <div class="virtue rv" style="--d:6">
+      <svg class="glyph doodle" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path style="--i:0" pathLength="1" d="M14,17 C14,7 40,7 40,19 C40,29 27,28 27,37"/>
+        <circle class="dot" style="--i:1" cx="27" cy="43" r="1.7"/>
+      </svg>
+      <h3>Is there follow-on capital?</h3>
+      <p>Yes. Our goal is for you to be successful enough at Elbow Grease to warrant a pre-seed investment from Gutter Capital of $1&ndash;2M.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= APPLY (contact styling) ================= -->
+<section class="sec contact" id="apply">
+  <p class="eyebrow rv">Ready?</p>
+  <h2 class="rv" style="--d:1">Come build with people who&rsquo;ve <span class="it">done it before.</span></h2>
+  <p class="promise rv" style="--d:2">&ldquo;This is not a finishing school. This is where you come to build a business.&rdquo;</p>
+  <div class="cta-row rv" style="--d:3">
+    <a class="pill" href="https://forms.gutter.cc/eg0002-application" target="_blank" rel="noopener noreferrer">Apply by July 31, 2026</a>
+    <a class="pill" href="https://elbowgrease.cc/" target="_blank" rel="noopener noreferrer">elbowgrease.cc &#8599;</a>
+  </div>
+
+  <svg class="plane doodle" viewBox="0 0 96 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <path style="--i:0" pathLength="1" d="M6,50 L84,8"/>
+    <path style="--i:1" pathLength="1" d="M84,8 L40,38 L46,56 L84,8"/>
+    <path style="--i:2" pathLength="1" d="M6,50 L40,38"/>
+    <path style="--i:3" pathLength="1" d="M10,58 C16,60 20,55 27,57" stroke-dasharray="3 6"/>
+  </svg>
+</section>
+
+<footer class="footer">
+  <a class="wordmark" href="index.html" aria-label="Gutter Capital"><span class="cap">G</span><span class="sc">UTTER</span></a>
+  <p class="fm">Elbow Grease &middot; a Gutter Capital accelerator &middot; Canal Street, Chinatown, NYC</p>
+  <p class="fm">Art &mdash; Mickey Lee &middot; photography Casey Kelbaugh &middot; video Andrew Einhorn &amp; Xynn Tii &middot; <a href="mailto:hello@gutter.cc">hello@gutter.cc</a> &middot; &copy; 2026 Gutter Capital</p>
+</footer>
+
+<script defer src="assets/site.js"></script>
+<style>.ribbon,.sb-badge{display:none!important} body{padding-bottom:44px}</style>
+<div style="position:fixed;left:0;right:0;bottom:0;z-index:2147483647;background:#111110;color:#f4f1ea;font:12px/1.6 system-ui,sans-serif;text-align:center;padding:9px 16px;">Unsolicited concept redesign by Angara — not affiliated with Gutter Capital. See the official site → <a href="https://www.gutter.cc" target="_blank" rel="noopener" style="color:#f4f1ea;text-decoration:underline;">gutter.cc</a></div>
+</body>
+</html>

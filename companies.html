@@ -1,0 +1,345 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Companies — Gutter Capital</title>
+<meta name="description" content="The complete Gutter Capital portfolio — twenty-two companies of consequence across Fund I and Fund II, building for affordability, economic mobility, and sustainability.">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTMiIGZpbGw9IiMxMTExMTAiLz48dGV4dCB4PSIzMiIgeT0iNDYiIGZvbnQtZmFtaWx5PSJHZW9yZ2lhLFRpbWVzIE5ldyBSb21hbixzZXJpZiIgZm9udC1zaXplPSI0NCIgZm9udC13ZWlnaHQ9IjYwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2Y0ZjFlYSI+RzwvdGV4dD48L3N2Zz4=">
+<style>
+/* ---- companies wall: page-scoped layout only (uses the shared tokens) ---- */
+.folio-intro{padding-bottom:clamp(40px,6vh,70px)}
+.folio-intro .eyebrow{justify-content:flex-start}
+.folio-intro h1{max-width:15em;margin:26px 0 0}
+.folio-intro .lead{margin-top:26px;max-width:34em;color:var(--muted);font-size:var(--p)}
+.meta-row{display:flex;flex-wrap:wrap;gap:14px 40px;margin-top:44px;
+  font-size:var(--eyebrow);letter-spacing:.3em;text-transform:uppercase;color:var(--muted)}
+.meta-row b{color:var(--ink);font-weight:500}
+.meta-row .hint{margin-left:auto}
+
+.wall{padding:0 var(--gutter) var(--sec-pad)}
+.fund-group{margin-top:clamp(20px,4vh,40px)}
+.fund-group + .fund-group{margin-top:clamp(80px,11vh,150px)}
+.fund-head{display:flex;align-items:baseline;gap:22px;flex-wrap:wrap;
+  border-bottom:1px solid var(--hair);padding-bottom:20px}
+.fund-head .fund-name{font-family:var(--serif);font-weight:340;font-size:var(--h3);line-height:1;color:var(--ink)}
+.fund-head .fund-count{font-size:var(--eyebrow);letter-spacing:.3em;text-transform:uppercase;color:var(--muted)}
+.fund-head .fund-tag{margin-left:auto;font-size:var(--small);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+
+.co-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));
+  column-gap:clamp(36px,6vw,110px);row-gap:clamp(28px,4vh,56px);margin-top:0}
+/* reserve the taped-chip space inside each cell so the reveal can never overlap a neighbour */
+.co-grid .co{border-top:1px solid var(--faint);padding:clamp(112px,14vh,132px) 2px 22px}
+.co-grid .co .chip{top:12px;left:0}
+.co-grid .co .co-name{white-space:normal}
+
+.fund-note{max-width:var(--gutter);}
+.folio-foot{border-top:1px solid var(--faint);margin:0 var(--gutter);
+  padding:clamp(40px,6vh,70px) 0 0;display:flex;gap:16px 34px;flex-wrap:wrap;align-items:baseline}
+.folio-foot p{font-size:var(--small);letter-spacing:.02em;color:var(--muted);max-width:40em}
+.folio-foot .tick{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--accent);margin-right:.5em;vertical-align:middle}
+
+.outro{text-align:left}
+.outro h2{max-width:16em;margin:22px 0 0}
+.outro .cta-row{margin-top:40px;display:flex;gap:16px;flex-wrap:wrap}
+
+@media(max-width:760px){
+  .co-grid{grid-template-columns:1fr}
+  .meta-row .hint{margin-left:0;width:100%}
+}
+</style>
+<script>
+/* pre-paint: QA flag only — html.anim is added by site.js inside rAF */
+(function(){
+  try{
+    var q = new URLSearchParams(location.search);
+    if(q.get('static')==='1'){ document.documentElement.classList.add('static'); }
+    var sh = parseInt(q.get('shift')||'0',10);
+    if(sh>0){
+      var st = document.createElement('style');
+      st.textContent = 'body{transform:translateY(-'+sh+'px)} .nav,.sb-badge,.ribbon{position:absolute!important}';
+      document.head.appendChild(st);
+    }
+  }catch(e){}
+})();
+</script>
+</head>
+<body>
+
+<!-- hand-drawn wobble filter for every doodle (shared with the home) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <filter id="rough" x="-8%" y="-8%" width="116%" height="116%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.013 0.021" numOctaves="2" seed="11" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="4.5"/>
+    </filter>
+    <!-- pen-tremble variants — the .doodle CSS boils through these so every line keeps lightly scratching -->
+    <filter id="rough2" x="-8%" y="-8%" width="116%" height="116%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.0135 0.0205" numOctaves="2" seed="3" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="4.9"/>
+    </filter>
+    <filter id="rough3" x="-8%" y="-8%" width="116%" height="116%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.0125 0.0215" numOctaves="2" seed="24" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="4.2"/>
+    </filter>
+    <filter id="rough4" x="-8%" y="-8%" width="116%" height="116%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.013 0.021" numOctaves="2" seed="8" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="4.7"/>
+    </filter>
+  </defs>
+</svg>
+
+<div class="sb-badge">Storyboard</div>
+<div class="ribbon">#52 Gutter Capital &middot; Companies &middot; Ref &mdash; Robin Capital</div>
+
+<header class="nav">
+  <a class="wordmark" href="index.html" aria-label="Gutter Capital — home"><span class="cap">G</span><span class="sc">UTTER</span><svg class="wm-line" viewBox="0 0 200 10" aria-hidden="true" focusable="false"><path pathLength="1" d="M4,6.4 C36,3.2 78,7.6 118,5 C148,3.2 176,6 196,4.4"/></svg></a>
+  <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="overlay" aria-label="Open menu"><i></i><i></i><i></i></button>
+</header>
+
+<div class="overlay" id="overlay" role="dialog" aria-modal="true" aria-label="Menu">
+  <button class="ol-close" id="menuClose">Close</button>
+  <nav>
+    <a class="ol-link" href="index.html">Home</a>
+    <a class="ol-link" href="introduction.html">A word from Dan &amp; James</a>
+    <a class="ol-link" href="companies.html" aria-current="page">Companies</a>
+    <a class="ol-link" href="letters.html">Letters &amp; writing</a>
+    <a class="ol-link" href="elbow-grease.html">Elbow Grease</a>
+    <a class="ol-link" href="have-a-question.html">Have a question?</a>
+  </nav>
+  <div class="ol-meta">
+    <a href="mailto:hello@gutter.cc">hello@gutter.cc</a>
+    <a href="https://elbowgrease.cc/" target="_blank" rel="noopener noreferrer">elbowgrease.cc &#8599;</a>
+    <span>New York City</span>
+  </div>
+</div>
+
+<!-- ================= HEADER ================= -->
+<section class="sec folio-intro" id="top">
+  <p class="eyebrow rv">
+    <svg class="glyph doodle" viewBox="0 0 64 44" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <path style="--i:0" pathLength="1" d="M4,38 L4,24 L14,24 L14,14 L26,14 L26,28 L38,28 L38,10 L50,10 L50,38"/>
+      <path style="--i:1" pathLength="1" d="M54,38 L54,26 M50,20 C50,15 60,15 60,20 L60,26 M48,26 L62,26"/>
+      <path style="--i:2" pathLength="1" d="M2,39 L62,39"/>
+    </svg>
+    The portfolio
+  </p>
+  <h1 class="rv" style="--d:1">Twenty-two companies of <span class="it">consequence</span>.</h1>
+  <p class="lead rv" style="--d:2">The complete Gutter Capital portfolio &mdash; founders building for affordability, economic mobility, and sustainability, across Fund&nbsp;I and Fund&nbsp;II.</p>
+  <p class="meta-row rv" style="--d:3">
+    <span><b>Fund I</b> &middot; Ten companies</span>
+    <span><b>Fund II</b> &middot; Twelve companies</span>
+    <span>New York City</span>
+    <span class="hint">Hover a name for its mark</span>
+  </p>
+</section>
+
+<!-- ================= THE WALL ================= -->
+<div class="wall">
+
+  <section class="fund-group" aria-labelledby="fund-1">
+    <div class="fund-head rv">
+      <h2 class="fund-name" id="fund-1">Fund I</h2>
+      <span class="fund-count">Ten companies</span>
+      <span class="fund-tag">The earliest bets</span>
+    </div>
+    <div class="co-grid">
+
+      <a class="co rv" style="--d:0" href="https://www.bikky.com/" target="_blank" rel="noopener noreferrer">
+        <span class="co-idx">01</span>
+        <span class="co-name">Bikky <span class="go" aria-hidden="true">&#8599;</span></span>
+        <span class="co-fund">bikky.com</span>
+        <span class="chip" aria-hidden="true"><img src="assets/logos/bikky.svg" alt="" loading="lazy" decoding="async"></span>
+      </a>
+
+      <a class="co rv" style="--d:1" href="https://www.buildcasa.com/" target="_blank" rel="noopener noreferrer">
+        <span class="co-idx">02</span>
+        <span class="co-name">BuildCasa <span class="go" aria-hidden="true">&#8599;</span></span>
+        <span class="co-fund">buildcasa.com</span>
+        <span class="chip" aria-hidden="true"><img src="assets/logos/buildcasa.svg" alt="" loading="lazy" decoding="async"></span>
+      </a>
+
+      <a class="co rv" style="--d:0" href="https://theclimatechoice.com/en/" target="_blank" rel="noopener noreferrer">
+        <span class="co-idx">03</span>
+        <span class="co-name">The Climate Choice <span class="go" aria-hidden="true">&#8599;</span></span>
+        <span class="co-fund">theclimatechoice.com</span>
+        <span class="chip" aria-hidden="true"><img src="assets/logos/climatechoice.png" alt="" loading="lazy" decoding="async"></span>
+      </a>
+
+      <a class="co rv" style="--d:1" href="https://denoutdoors.com/" target="_blank" rel="noopener noreferrer">
+        <span class="co-idx">04</span>
+        <span class="co-name">DEN <span class="go" aria-hidden="true">&#8599;</span></span>
+        <span class="co-fund">denoutdoors.com</span>
+        <span class="chip" aria-hidden="true"><img src="assets/logos/den.png" alt="" loading="lazy" decoding="async"></span>
+      </a>
+
+      <a class="co rv" style="--d:0" href="https://www.withforerunner.com/" target="_blank" rel="noopener noreferrer">
+        <span class="co-idx">05</span>
+        <span class="co-name">Forerunner <span class="go" aria-hidden="true">&#8599;</span></span>
+        <span class="co-fund">withforerunner.com</span>
+        <span class="chip inkbg" aria-hidden="true"><img src="assets/logos/forerunner.svg" alt="" loading="lazy" decoding="async"></span>
+      </a>
+
+      <a class="co rv" style="--d:1" href="https://www.openigloo.com/" target="_blank" rel="noopener noreferrer">
+        <span class="co-idx">06</span>
+        <span class="co-name">OpenIgloo <span class="go" aria-hidden="true">&#8599;</span></span>
+        <span class="co-fund">openigloo.com</span>
+        <span class="chip" aria-hidden="true"><img src="assets/logos/openigloo.png" alt="" loading="lazy" decoding="async"></span>
+      </a>
+
+      <a class="co rv" style="--d:0" href="https://www.opus.so/" target="_blank" rel="noopener noreferrer">
+        <span class="co-idx">07</span>
+        <span class="co-name">Opus <span class="go" aria-hidden="true">&#8599;</span></span>
+        <span class="co-fund">opus.so</span>
+        <span class="chip" aria-hidden="true"><img src="assets/logos/opus.svg" alt="" loading="lazy" decoding="async"></span>
+      </a>
+
+      <a class="co rv" style="--d:1" href="https://www.tetra.com/" target="_blank" rel="noopener noreferrer">
+        <span class="co-idx">08</span>
+        <span class="co-name">Tetra <span class="go" aria-hidden="true">&#8599;</span></span>
+        <span class="co-fund">tetra.com</span>
+        <span class="chip" aria-hidden="true"><img src="assets/logos/tetra.svg" alt="" loading="lazy" decoding="async"></span>
+      </a>
+
+      <a class="co rv" style="--d:0" href="https://treehouse.pro/" target="_blank" rel="noopener noreferrer">
+        <span class="co-idx">09</span>
+        <span class="co-name">Treehouse <span class="go" aria-hidden="true">&#8599;</span></span>
+        <span class="co-fund">treehouse.pro</span>
+        <span class="chip" aria-hidden="true"><img src="assets/logos/treehouse.png" alt="" loading="lazy" decoding="async"></span>
+      </a>
+
+      <a class="co rv" style="--d:1" href="https://getwats.com/" target="_blank" rel="noopener noreferrer">
+        <span class="co-idx">10</span>
+        <span class="co-name">WATS <span class="go" aria-hidden="true">&#8599;</span></span>
+        <span class="co-fund">getwats.com</span>
+        <span class="chip" aria-hidden="true"><img src="assets/logos/wats.png" alt="" loading="lazy" decoding="async"></span>
+      </a>
+
+    </div>
+  </section>
+
+  <section class="fund-group" aria-labelledby="fund-2">
+    <div class="fund-head rv">
+      <h2 class="fund-name" id="fund-2">Fund II</h2>
+      <span class="fund-count">Twelve companies</span>
+      <span class="fund-tag">The current book</span>
+    </div>
+    <div class="co-grid">
+
+      <a class="co rv" style="--d:0" href="https://www.alleratech.com/" target="_blank" rel="noopener noreferrer">
+        <span class="co-idx">11</span>
+        <span class="co-name">Allera <span class="go" aria-hidden="true">&#8599;</span></span>
+        <span class="co-fund">alleratech.com</span>
+        <span class="chip" aria-hidden="true"><img src="assets/logos/allera.png" alt="" loading="lazy" decoding="async"></span>
+      </a>
+
+      <a class="co rv" style="--d:1" href="https://besample.app/" target="_blank" rel="noopener noreferrer">
+        <span class="co-idx">12</span>
+        <span class="co-name">Besample <span class="go" aria-hidden="true">&#8599;</span></span>
+        <span class="co-fund">besample.app</span>
+        <span class="chip" aria-hidden="true"><img src="assets/logos/besample.png" alt="" loading="lazy" decoding="async"></span>
+      </a>
+
+      <a class="co rv" style="--d:0" href="https://askdewey.co/" target="_blank" rel="noopener noreferrer">
+        <span class="co-idx">13</span>
+        <span class="co-name">Dewey <span class="go" aria-hidden="true">&#8599;</span></span>
+        <span class="co-fund">askdewey.co</span>
+        <span class="chip" aria-hidden="true"><img src="assets/logos/dewey.svg" alt="" loading="lazy" decoding="async"></span>
+      </a>
+
+      <a class="co rv" style="--d:1" href="https://faraday.so/" target="_blank" rel="noopener noreferrer">
+        <span class="co-idx">14</span>
+        <span class="co-name">Faraday <span class="go" aria-hidden="true">&#8599;</span></span>
+        <span class="co-fund">faraday.so</span>
+        <span class="chip" aria-hidden="true"><img src="assets/logos/faraday.png" alt="" loading="lazy" decoding="async"></span>
+      </a>
+
+      <a class="co rv" style="--d:0" href="https://farmevo.ai/" target="_blank" rel="noopener noreferrer">
+        <span class="co-idx">15</span>
+        <span class="co-name">FarmEvo <span class="go" aria-hidden="true">&#8599;</span></span>
+        <span class="co-fund">farmevo.ai</span>
+        <span class="chip" aria-hidden="true"><img src="assets/logos/farmevo.png" alt="" loading="lazy" decoding="async"></span>
+      </a>
+
+      <a class="co rv" style="--d:1" href="https://parcell.ai/" target="_blank" rel="noopener noreferrer">
+        <span class="co-idx">16</span>
+        <span class="co-name">Parcell <span class="go" aria-hidden="true">&#8599;</span></span>
+        <span class="co-fund">parcell.ai</span>
+        <span class="chip" aria-hidden="true"><img src="assets/logos/parcell.png" alt="" loading="lazy" decoding="async"></span>
+      </a>
+
+      <a class="co rv" style="--d:0" href="https://www.rebuild.work/" target="_blank" rel="noopener noreferrer">
+        <span class="co-idx">17</span>
+        <span class="co-name">Rebuild <span class="go" aria-hidden="true">&#8599;</span></span>
+        <span class="co-fund">rebuild.work</span>
+        <span class="chip" aria-hidden="true"><img src="assets/logos/rebuild.png" alt="" loading="lazy" decoding="async"></span>
+      </a>
+
+      <a class="co rv" style="--d:1" href="https://www.recharged.com/" target="_blank" rel="noopener noreferrer">
+        <span class="co-idx">18</span>
+        <span class="co-name">Recharged <span class="go" aria-hidden="true">&#8599;</span></span>
+        <span class="co-fund">recharged.com</span>
+        <span class="chip" aria-hidden="true"><img src="assets/logos/recharged.svg" alt="" loading="lazy" decoding="async"></span>
+      </a>
+
+      <a class="co rv" style="--d:0" href="https://retailpath.xyz/" target="_blank" rel="noopener noreferrer">
+        <span class="co-idx">19</span>
+        <span class="co-name">RetailPath <span class="go" aria-hidden="true">&#8599;</span></span>
+        <span class="co-fund">retailpath.xyz</span>
+        <span class="chip" aria-hidden="true"><img src="assets/logos/retailpath.png" alt="" loading="lazy" decoding="async"></span>
+      </a>
+
+      <a class="co rv" style="--d:1" href="https://www.roble.eco/" target="_blank" rel="noopener noreferrer">
+        <span class="co-idx">20</span>
+        <span class="co-name">Roble <span class="go" aria-hidden="true">&#8599;</span></span>
+        <span class="co-fund">roble.eco</span>
+        <span class="chip inkbg" aria-hidden="true"><img src="assets/logos/roble.svg" alt="" loading="lazy" decoding="async"></span>
+      </a>
+
+      <a class="co rv" style="--d:0" href="https://www.soundtrace.com/" target="_blank" rel="noopener noreferrer">
+        <span class="co-idx">21</span>
+        <span class="co-name">Soundtrace <span class="go" aria-hidden="true">&#8599;</span></span>
+        <span class="co-fund">soundtrace.com</span>
+        <span class="chip inkbg" aria-hidden="true"><img src="assets/logos/soundtrace.png" alt="" loading="lazy" decoding="async"></span>
+      </a>
+
+      <a class="co rv" style="--d:1" href="https://www.upkid.com" target="_blank" rel="noopener noreferrer">
+        <span class="co-idx">22</span>
+        <span class="co-name">Upkid <span class="go" aria-hidden="true">&#8599;</span></span>
+        <span class="co-fund">upkid.com</span>
+        <span class="chip" aria-hidden="true"><img src="assets/logos/upkid.svg" alt="" loading="lazy" decoding="async"></span>
+      </a>
+
+    </div>
+  </section>
+
+  <div class="folio-foot rv">
+    <p><span class="tick" aria-hidden="true"></span><b>Fund III &mdash; $75M</b>, closed June&nbsp;16, 2026 &mdash; is being deployed now. Its companies will join this list as we build alongside them.</p>
+  </div>
+
+</div>
+
+<!-- ================= OUTRO / CONTACT ================= -->
+<section class="sec outro" id="contact">
+  <p class="eyebrow rv">Have a question?</p>
+  <h2 class="rv" style="--d:1">Building for affordability, mobility, or sustainability? We&rsquo;d love to <span class="it">hear from you</span>.</h2>
+  <div class="cta-row rv" style="--d:2">
+    <a class="pill" href="mailto:hello@gutter.cc">hello@gutter.cc</a>
+    <a class="pill" href="https://elbowgrease.cc/" target="_blank" rel="noopener noreferrer">Elbow Grease &mdash; apply &#8599;</a>
+    <a class="pill" href="index.html">Back to home</a>
+  </div>
+</section>
+
+<footer class="footer">
+  <a class="wordmark" href="index.html" aria-label="Gutter Capital"><span class="cap">G</span><span class="sc">UTTER</span></a>
+  <p class="fm">Quarterly letters, periodical writing &amp; conversations</p>
+  <p class="fm">New York City &middot; <a href="mailto:hello@gutter.cc">hello@gutter.cc</a> &middot; &copy; 2026 Gutter Capital</p>
+</footer>
+
+<script defer src="assets/site.js"></script>
+<style>.ribbon,.sb-badge{display:none!important} body{padding-bottom:44px}</style>
+<div style="position:fixed;left:0;right:0;bottom:0;z-index:2147483647;background:#111110;color:#f4f1ea;font:12px/1.6 system-ui,sans-serif;text-align:center;padding:9px 16px;">Unsolicited concept redesign by Angara — not affiliated with Gutter Capital. See the official site → <a href="https://www.gutter.cc" target="_blank" rel="noopener" style="color:#f4f1ea;text-decoration:underline;">gutter.cc</a></div>
+</body>
+</html>
