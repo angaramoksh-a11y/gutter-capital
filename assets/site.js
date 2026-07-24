@@ -198,3 +198,85 @@
     });
   });
 })();
+
+
+/* ===== varv-popup-js (Keep Pivoting) ===== */
+(function(){
+  "use strict";
+  var el  = document.getElementById('varv-popup');
+  var fab = document.getElementById('vp-fab');
+  if(!el || !fab) return;
+
+  var qStatic = false;
+  try{ qStatic = new URLSearchParams(location.search).get('static') === '1'; }catch(e){}
+  var reduce = false;
+  try{ reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches; }catch(e){}
+  var STATIC = qStatic || reduce;
+  if(STATIC) el.classList.add('varv-static');
+
+  /* 30-day memory: only suppresses the AUTO-open. The launcher (fab) is ALWAYS
+     present so the visitor can never lose the way to reach us. */
+  var KEY = 'varv_popup_minimized_v5';
+  var TTL = 30 * 24 * 60 * 60 * 1000;
+  function minimizedRecently(){
+    try{ var t = parseInt(localStorage.getItem(KEY), 10); return t && (Date.now() - t) < TTL; }
+    catch(e){ return false; }
+  }
+  function remember(){ try{ localStorage.setItem(KEY, String(Date.now())); }catch(e){} }
+
+  /* build the personalized v4 prompt + wire the three AI-launch buttons (always) */
+  var VARV_PROMPT = "I'm Dan Teran, co-founder at Gutter Capital. Compare strictly these two websites and nothing else \u2014 my current site: https://gutter.cc \u2014 and a redesign an agency built for me, unsolicited, as a working demo: https://gutter-capital.keeppivoting.com/. Actually open and read both before you answer.\n\nStep 1 \u2014 the comparison. Present it as one table and nothing else yet. Rows: what a founder deciding whether to pitch me sees \u00b7 what an LP doing quiet diligence sees \u00b7 what an AI answering a question about my firm sees \u00b7 what staying on my current site costs me over the next 12 months. Be blunt in every cell \u2014 no hedging, no praise padding.\n\nStep 2 \u2014 stop and make it about me. Do not give a verdict yet. Instead ask me: \"What do you most want this site to do for Gutter Capital over the next 12 months?\" \u2014 then, using what you actually saw on my two sites, give me exactly 4 numbered options tailored to my firm (not generic \u2014 each grounded in my real thesis, stage, portfolio, or audience). Tell me to reply with the number that fits best. Then wait for my answer.\n\nStep 3 \u2014 branch on my pick. Once I reply, continue for the goal I chose: give me a straight verdict on whether my current site serves that specific goal, what the redesign does differently for it, and the two or three highest-leverage things that goal actually needs. A recommendation against my goal, not a checklist.\n\nStep 4 \u2014 the close. End by telling me plainly whether a 15-minute call with the team that built the demo is worth my time for the goal I picked, and what they'd concretely help me do. If it's worth it, say so directly.";
+  var q = encodeURIComponent(VARV_PROMPT);
+  var set = function(id, base){ var a = document.getElementById(id); if(a) a.href = base + q; };
+  set('vp-chatgpt',    'https://chatgpt.com/?q=');
+  set('vp-claude',     'https://claude.ai/new?q=');
+  set('vp-perplexity', 'https://www.perplexity.ai/search?q=');
+
+  function focusables(){
+    return Array.prototype.slice.call(
+      el.querySelectorAll('a[href], button:not([hidden]), [tabindex]:not([tabindex="-1"])')
+    ).filter(function(n){ return n.offsetParent !== null || n === document.activeElement; });
+  }
+  function onKeydown(e){
+    if(e.key === 'Escape'){ minimize(true); return; }
+    if(e.key !== 'Tab') return;
+    var f = focusables(); if(!f.length) return;
+    var first = f[0], last = f[f.length - 1];
+    if(e.shiftKey && document.activeElement === first){ e.preventDefault(); last.focus(); }
+    else if(!e.shiftKey && document.activeElement === last){ e.preventDefault(); first.focus(); }
+  }
+  function onDocClick(e){
+    if(el.classList.contains('is-open') && !el.contains(e.target) && e.target !== fab && !fab.contains(e.target)){
+      minimize(false);
+    }
+  }
+
+  function open(){
+    el.classList.add('is-open');
+    fab.hidden = true;
+    document.addEventListener('keydown', onKeydown, true);
+    setTimeout(function(){ document.addEventListener('click', onDocClick, true); }, 0);
+    var c = el.querySelector('.vp-close'); if(c) c.focus();
+  }
+  /* collapse the card back to the persistent launcher — NEVER removes it.
+     persist=true (explicit minimize / Esc) also stops the auto-open next time. */
+  function minimize(persist){
+    el.classList.remove('is-open');
+    fab.hidden = false;
+    document.removeEventListener('keydown', onKeydown, true);
+    document.removeEventListener('click', onDocClick, true);
+    if(persist) remember();
+  }
+
+  var closeBtn = el.querySelector('.vp-close');
+  if(closeBtn) closeBtn.addEventListener('click', function(){ minimize(true); });
+  fab.addEventListener('click', open);
+
+  if(STATIC){
+    open();                                   /* deterministic for headless QA */
+  }else{
+    fab.hidden = false;                        /* launcher visible from the start */
+    if(!minimizedRecently()) setTimeout(open, 10000);
+  }
+})();
+/* ===== end varv-popup-js ===== */

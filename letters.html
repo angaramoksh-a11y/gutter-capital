@@ -408,5 +408,32 @@
 <script defer src="assets/site.js"></script>
 <style>.ribbon,.sb-badge{display:none!important} body{padding-bottom:44px}</style>
 <div style="position:fixed;left:0;right:0;bottom:0;z-index:2147483647;background:#111110;color:#f4f1ea;font:12px/1.6 system-ui,sans-serif;text-align:center;padding:9px 16px;">Unsolicited concept redesign by Angara — not affiliated with Gutter Capital. See the official site → <a href="https://www.gutter.cc" target="_blank" rel="noopener" style="color:#f4f1ea;text-decoration:underline;">gutter.cc</a></div>
+<!-- ===== varv-popup markup (Keep Pivoting) — injected before </body> ===== -->
+<button type="button" id="vp-fab" aria-label="Open note from Keep Pivoting">
+  <span class="vp-fab-dot" aria-hidden="true"></span>
+  <span class="vp-fab-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg></span>
+  Keep Pivoting
+</button>
+<div id="varv-popup" role="dialog" aria-label="A note from Keep Pivoting" aria-live="polite">
+  <button type="button" class="vp-close" aria-label="Minimize">&minus;</button>
+  <div class="vp-inner">
+    <p class="vp-eyebrow">Built by Keep Pivoting</p>
+    <p class="vp-tag">Don&rsquo;t take our word for it &mdash; ask your AI which site wins you business.</p>
+    <div class="vp-ai">
+      <a id="vp-chatgpt" href="#" target="_blank" rel="noopener">
+        <span class="vp-dot" style="background:#10a37f"></span> Ask ChatGPT
+      </a>
+      <a id="vp-claude" href="#" target="_blank" rel="noopener">
+        <span class="vp-dot" style="background:#d97757"></span> Ask Claude
+      </a>
+      <a id="vp-perplexity" href="#" target="_blank" rel="noopener">
+        <span class="vp-dot" style="background:#20b8cd"></span> Ask Perplexity
+      </a>
+    </div>
+    <a class="vp-book" href="https://cal.com/keep-pivoting/30min" target="_blank" rel="noopener">Book a call &rarr;</a>
+  </div>
+</div>
+<!-- ===== end varv-popup markup ===== -->
+
 </body>
 </html>
